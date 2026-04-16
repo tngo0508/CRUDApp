@@ -1,0 +1,8 @@
+# For more info on HTTP files go to https://aka.ms/vs/httpfile
+### Test PostAuthor API
+POST https://localhost:7231/api/Authors
+Content-Type: application/json
+
+{
+  "name": "John Doe"
+}
